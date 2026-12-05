@@ -17,7 +17,7 @@
 ---
 
 ### 💡 About me
-- 🛠 I’m currently working on a Bible (Engine built over Pyxel) for The-Last-Thing-I-Forgot and on Auvii
+- 🛠 I’m currently working on Bible (Engine built over Pyxel) for The-Last-Thing-I-Forgot and on Auvii
 
 ---
 
